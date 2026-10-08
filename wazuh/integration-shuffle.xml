@@ -1,0 +1,9 @@
+<!-- Add inside <ossec_config> in /var/ossec/etc/ossec.conf on the Wazuh manager.
+     Replace SHUFFLE_WEBHOOK_URL with the URL shown on your Shuffle workflow's Webhook trigger.
+     Never commit the real URL: anyone who has it can send events to your workflow. -->
+<integration>
+  <name>shuffle</name>
+  <hook_url>SHUFFLE_WEBHOOK_URL</hook_url>
+  <level>5</level>
+  <alert_format>json</alert_format>
+</integration>

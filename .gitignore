@@ -1,0 +1,9 @@
+# secrets
+.env
+*.key
+*.pem
+*api_key*
+*secret*
+# local data
+*.log
+*.db

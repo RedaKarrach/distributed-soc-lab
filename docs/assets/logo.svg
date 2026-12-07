@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Distributed SOC lab logo: a shield around an automated loop from detection to a closed case">
+<defs>
+<radialGradient id="bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#141b46"/><stop offset="1" stop-color="#05070f"/></radialGradient>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="haze" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="24"/></filter>
+<clipPath id="tile"><rect x="6" y="6" width="500" height="500" rx="112"/></clipPath>
+<linearGradient id="shield" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e2766"/><stop offset="1" stop-color="#0a0f2e"/></linearGradient><marker id="ah-a" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M1,1 L6,4 L1,7" fill="none" stroke="#ff9f43" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="ah-t" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M1,1 L6,4 L1,7" fill="none" stroke="#2dd4bf" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="ah-g" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M1,1 L6,4 L1,7" fill="none" stroke="#34d399" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="ah-r" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M1,1 L6,4 L1,7" fill="none" stroke="#ff5470" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect x="6" y="6" width="500" height="500" rx="112" fill="url(#bg)" stroke="#232b5e" stroke-width="2"/>
+<g clip-path="url(#tile)">
+
+<ellipse cx="256" cy="260" rx="160" ry="160" fill="#6d7cff" opacity=".16" filter="url(#haze)"/>
+<path d="M256,52 L420,108 V236 C420,346 348,420 256,462 C164,420 92,346 92,236 V108 Z" fill="url(#shield)" stroke="#8b97ff" stroke-width="8" stroke-linejoin="round"/>
+<path d="M256,78 L396,126 V236 C396,330 336,394 256,432" fill="none" stroke="#ffffff" stroke-width="4" opacity=".12"/>
+<!-- the loop: detect, orchestrate, enrich, close -->
+<g fill="none" stroke-width="7" stroke-linecap="round">
+  <path d="M210,182 A92,92 0 0 1 302,182" stroke="#ff9f43"/>
+  <path d="M330,214 A92,92 0 0 1 330,306" stroke="#2dd4bf"/>
+  <path d="M302,338 A92,92 0 0 1 210,338" stroke="#34d399"/>
+  <path d="M182,306 A92,92 0 0 1 182,214" stroke="#ff5470"/>
+</g>
+<g filter="url(#soft)">
+<circle cx="256" cy="168" r="30" fill="#0b1026" stroke="#ff9f43" stroke-width="8"/><path d="M244,168 L256,154 L268,168 L256,182 Z" fill="#ff9f43"/>
+<circle cx="348" cy="260" r="30" fill="#0b1026" stroke="#2dd4bf" stroke-width="8"/><circle cx="348" cy="260" r="10" fill="none" stroke="#2dd4bf" stroke-width="6"/>
+<circle cx="256" cy="352" r="30" fill="#0b1026" stroke="#34d399" stroke-width="8"/><path d="M244,352 L253,361 L270,342" fill="none" stroke="#34d399" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="164" cy="260" r="30" fill="#0b1026" stroke="#ff5470" stroke-width="8"/><path d="M164,246 V264 M164,274 V276" stroke="#ff5470" stroke-width="7" stroke-linecap="round"/>
+</g>
+<!-- two hosts -->
+<g fill="#0b1026" stroke="#8b97ff" stroke-width="4">
+  <rect x="226" y="236" width="60" height="22" rx="5"/><rect x="226" y="264" width="60" height="22" rx="5"/>
+</g>
+<g fill="#2dd4bf"><circle cx="240" cy="247" r="4"/><circle cx="240" cy="275" r="4"/></g>
+<path d="M254,247 H274 M254,275 H274" stroke="#8b97ff" stroke-width="4" stroke-linecap="round"/>
+
+</g>
+</svg>

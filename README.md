@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/assets/logo-wordmark.png" width="860" alt="Distributed SOC Lab: from detection to a closed TheHive case"></p>
+
 # Distributed SOC Lab: automated incident response playbooks
 
 *Playbooks de réponse automatisée aux attaques les plus répandues*
